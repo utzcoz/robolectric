@@ -78,6 +78,7 @@ include(
   ":resources",
   ":robolectric",
   ":runner:common",
+  ":runner:kotest",
   ":sandbox",
   ":shadowapi",
   ":shadows:framework",

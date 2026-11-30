@@ -32,6 +32,8 @@ error-prone-gradle = "5.2.0"
 
 # https://kotlinlang.org/docs/releases.html#release-details
 kotlin = "2.4.21"
+# Published Kotlin runner integrations also support Kotlin 2.2 consumers.
+runner-kotlin = "2.2.21"
 
 # https://github.com/google/ksp/releases
 ksp = "2.3.14"
@@ -87,6 +89,9 @@ junit4 = "4.13.2"
 junit-jupiter = "6.1.3"
 # The oldest JUnit the junit-platform engine supports, which it is built against.
 junit5 = "5.14.5"
+
+# https://github.com/kotest/kotest/releases
+kotest = "6.2.5"
 
 # https://github.com/google/libphonenumber/releases
 libphonenumber = "9.0.44"
@@ -153,8 +158,10 @@ zipflinger = { module = "com.android:zipflinger", version.ref = "android-gradle"
 android-tools-common = { module = "com.android.tools:common", version.ref = "android-tools-common" }
 
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
+runner-kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "runner-kotlin" }
 kotlin-bom = { module = "org.jetbrains.kotlin:kotlin-bom", version.ref = "kotlin" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinx-coroutines" }
 molecule-runtime = { module = "app.cash.molecule:molecule-runtime", version.ref = "molecule" }
 
@@ -201,6 +208,10 @@ junit-platform-engine = { module = "org.junit.platform:junit-platform-engine" }
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
 junit-platform-testkit = { module = "org.junit.platform:junit-platform-testkit" }
 junit-vintage = { module = "org.junit.vintage:junit-vintage-engine" }
+
+kotest-assertions-core = { module = "io.kotest:kotest-assertions-core", version.ref = "kotest" }
+kotest-framework-engine = { module = "io.kotest:kotest-framework-engine", version.ref = "kotest" }
+kotest-runner-junit6 = { module = "io.kotest:kotest-runner-junit6", version.ref = "kotest" }
 
 javax-annotation-api = { module = "javax.annotation:javax.annotation-api", version.ref = "javax-annotation-api" }
 javax-inject = { module = "javax.inject:javax.inject", version.ref = "javax-inject" }
@@ -305,6 +316,7 @@ robolectric-deployed-java-module = { id = "org.robolectric.gradle.DeployedRoboJa
 robolectric-deployed-kotlin-module = { id = "org.robolectric.gradle.DeployedRoboKotlinModulePlugin" }
 robolectric-gradle-managed-device = { id = "org.robolectric.gradle.GradleManagedDevicePlugin" }
 robolectric-java-module = { id = "org.robolectric.gradle.RoboJavaModulePlugin" }
+robolectric-kotlin-module = { id = "org.robolectric.gradle.RoboKotlinModulePlugin" }
 robolectric-spotless = { id = "org.robolectric.gradle.SpotlessPlugin" }
 robolectric-shadows = { id = "org.robolectric.gradle.ShadowsPlugin" }
 robolectric-javadoc = { id = "org.robolectric.gradle.AggregateJavadocPlugin" }
