@@ -79,6 +79,7 @@ include(
   ":robolectric",
   ":runner:common",
   ":runner:kotest",
+  ":runner:kotest-gradle-plugin",
   ":sandbox",
   ":shadowapi",
   ":shadows:framework",

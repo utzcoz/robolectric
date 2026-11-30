@@ -10,6 +10,7 @@ For JUnit Jupiter (JUnit 5/6), see the separate `:junit-platform` module.
 | ------ | -------- | ------- |
 | `:runner:common` | `runner-common` | Framework-independent Java 11 API |
 | `:runner:kotest` | `runner-kotest` | Kotest extension (Java 17, Kotlin 2.2+) |
+| `:runner:kotest-gradle-plugin` | plugin `org.robolectric.kotest` | Android-aware Kotest spec discovery |
 
 ## Kotest (`:runner:kotest`)
 
@@ -35,8 +36,10 @@ class MySpec : FunSpec({
 
 Use `org.robolectric.kotest.RobolectricExtension` or `RobolectricSpec`
 (requires a no-arg constructor). Supports `IsolationMode.InstancePerRoot`,
-`Dispatchers.Main`, and `coroutineTestScope = true`. Launchers outside JUnit
-Platform can pass `runner-kotest` as `-javaagent`.
+`Dispatchers.Main`, and `coroutineTestScope = true`.
+
+With Kotest's Gradle plugin, apply `org.robolectric.kotest`; other launchers
+outside JUnit Platform can pass `runner-kotest` as `-javaagent`.
 
 ## Framework-independent API (`:runner:common`)
 
