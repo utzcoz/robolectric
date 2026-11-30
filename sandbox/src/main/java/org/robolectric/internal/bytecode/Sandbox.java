@@ -89,6 +89,14 @@ public class Sandbox {
     });
   }
 
+  /**
+   * Submits {@code runnable} to run asynchronously on the sandbox's main thread without blocking
+   * the calling thread.
+   */
+  public void executeOnMainThread(Runnable runnable) {
+    executorService.execute(runnable);
+  }
+
   public void runOnMainThreadWithClassLoader(Runnable runnable) {
     runOnMainThread(() -> {
       ClassLoader priorContextClassLoader = Thread.currentThread().getContextClassLoader();
